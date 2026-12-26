@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chef Catering — Nasi Kotak & Catering Rumahan</title>
+    <meta
+      name="description"
+      content="Chef Catering menyediakan nasi kotak dan catering rumahan dengan bahan segar setiap hari. Cocok untuk rapat, arisan, syukuran, dan hajatan."
+    />
+    <link rel="icon" type="image/png" href="logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== NAVIGASI ===== -->
+    <nav id="navbar">
+      <div class="layar-dalam nav-isi">
+        <a href="#home" class="logo" aria-label="Chef Catering — kembali ke atas">
+          <img src="logo white.png" alt="Chef Catering" class="putih" width="350" height="349" />
+          <img src="logo.png" alt="" class="hitam" width="356" height="360" />
+        </a>
+        <ul class="menu" id="menu-nav">
+          <li><a href="#home" class="aktif">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#aboutus">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-aksi">
+          <button type="button" class="tombol-keranjang" id="buka-keranjang-nav" aria-label="Buka keranjang pesanan">
+            <svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            <span class="lencana" id="lencana-nav" hidden>0</span>
+          </button>
+          <button type="button" class="tombol-menu" id="tombol-menu" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="menu-nav">
+            <span class="garis"></span>
+            <span class="garis"></span>
+            <span class="garis"></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <header id="home">
+      <div class="hero-latar" aria-hidden="true"></div>
+      <div class="hero-tirai" aria-hidden="true"></div>
+      <div class="layar-dalam">
+        <div class="hero-konten">
+          <span class="hero-label" id="hero-label"></span>
+          <h1 id="hero-judul"></h1>
+          <p class="hero-teks" id="hero-teks"></p>
+          <div class="hero-tombol">
+            <a href="#menu" class="tombol">Lihat Menu <span aria-hidden="true">→</span></a>
+            <a href="#contact" class="tombol tombol-garis">Hubungi Kami</a>
+          </div>
+          <ul class="hero-poin" id="hero-poin"></ul>
+        </div>
+      </div>
+      <a href="#aboutus" class="hero-gulir" aria-label="Gulir ke bagian tentang kami"><span></span></a>
+    </header>
+
+    <main>
+      <!-- ===== TENTANG KAMI ===== -->
+      <section id="aboutus">
+        <div class="layar-dalam tentang">
+          <div class="tentang-visual reveal">
+            <img class="foto-utama" src="b.jpg" alt="Nasi kotak sate ayam Chef Catering" />
+            <img class="foto-kecil" src="a.jpg" alt="Nasi kotak ayam kremes Chef Catering" />
+            <div class="stiker" aria-hidden="true">
+              <svg viewBox="0 0 120 120">
+                <defs>
+                  <path id="lintasan-stiker" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0" />
+                </defs>
+                <text><textPath href="#lintasan-stiker">FRESH • HOMEMADE • CHEF CATERING • </textPath></text>
+              </svg>
+              <span>★</span>
+            </div>
+          </div>
+          <div class="tentang-teks reveal">
+            <span class="label" id="tentang-label"></span>
+            <h2 id="tentang-judul"></h2>
+            <p class="tentang-ringkasan" id="tentang-ringkasan"></p>
+            <div class="tentang-paragraf" id="tentang-paragraf"></div>
+            <ul class="daftar-centang" id="tentang-poin"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== MENU ===== -->
+      <section id="menu" class="abu">
+        <div class="layar-dalam">
+          <div class="kepala reveal">
+            <span class="label">Menu Andalan</span>
+            <h2>Pilih Nasi Kotak Favoritmu</h2>
+            <p>Semua menu dimasak segar pada hari pengantaran. Tambahkan ke keranjang, atur jumlahnya, lalu kirim pesanan lewat WhatsApp.</p>
+          </div>
+          <div class="filter" id="filter-menu" role="group" aria-label="Filter kategori menu"></div>
+          <div class="grid-menu" id="daftar-menu"></div>
+          <p class="catatan-menu">
+            Minimal pemesanan 10 kotak untuk area dalam kota. Butuh menu khusus atau porsi besar? <a href="#contact">Hubungi kami</a>.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===== KEUNGGULAN ===== -->
+      <section id="keunggulan">
+        <div class="layar-dalam">
+          <div class="kepala reveal">
+            <span class="label">Kenapa Chef Catering?</span>
+            <h2>Masak dengan Hati, Antar dengan Tanggung Jawab</h2>
+          </div>
+          <div class="grid-keunggulan" id="keunggulan-grid"></div>
+        </div>
+      </section>
+
+      <!-- ===== TESTIMONI ===== -->
+      <section class="pita" id="testimoni">
+        <div class="layar-dalam">
+          <div class="reveal">
+            <span class="label">Kata Pelanggan</span>
+            <h2>Kata Mereka yang Sudah Mencoba</h2>
+          </div>
+          <div class="slider" id="slider-testimoni" aria-roledescription="carousel" aria-label="Testimoni pelanggan">
+            <div class="slider-lintasan" id="lintasan-testimoni"></div>
+          </div>
+          <div class="slider-kontrol">
+            <button type="button" class="slider-panah" id="testi-sebelum" aria-label="Testimoni sebelumnya">
+              <svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <div class="slider-titik" id="titik-testimoni"></div>
+            <button type="button" class="slider-panah" id="testi-sesudah" aria-label="Testimoni berikutnya">
+              <svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CARA PESAN ===== -->
+      <section id="cara-pesan" class="abu">
+        <div class="layar-dalam">
+          <div class="kepala reveal">
+            <span class="label">Cara Pesan</span>
+            <h2>Tiga Langkah, Pesanan Siap Diantar</h2>
+          </div>
+          <div class="grid-langkah" id="langkah-grid"></div>
+        </div>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section id="faq">
+        <div class="layar-dalam faq-grid">
+          <div class="faq-kiri reveal">
+            <span class="label">FAQ</span>
+            <h2>Pertanyaan yang Sering Ditanyakan</h2>
+            <p>Belum menemukan jawaban yang kamu cari? Tim kami siap membantu lewat WhatsApp.</p>
+            <a class="tombol tombol-wa" href="#" target="_blank" rel="noopener" data-wa="Halo Chef Catering, saya ingin bertanya seputar pemesanan.">
+              <svg class="ikon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+              Tanya via WhatsApp
+            </a>
+          </div>
+          <div class="faq-daftar reveal" id="daftar-faq"></div>
+        </div>
+      </section>
+
+      <!-- ===== KONTAK ===== -->
+      <section id="contact" class="abu">
+        <div class="layar-dalam">
+          <div class="kepala reveal">
+            <span class="label">Hubungi Kami</span>
+            <h2>Ada Acara? Ngobrol Dulu Yuk</h2>
+            <p>Isi form di bawah atau langsung hubungi kami — kami balas secepat piring disajikan.</p>
+          </div>
+          <div class="kontak-grid">
+            <div class="kontak-daftar reveal" id="kontak-daftar"></div>
+            <form class="kontak-form reveal" id="form-kontak" novalidate>
+              <div class="field">
+                <label for="k-nama">Nama</label>
+                <input id="k-nama" name="nama" type="text" placeholder="Nama kamu" autocomplete="name" />
+                <span class="galat"></span>
+              </div>
+              <div class="field">
+                <label for="k-wa">No. WhatsApp <small>(opsional)</small></label>
+                <input id="k-wa" name="wa" type="tel" placeholder="08xx xxxx xxxx" autocomplete="tel" />
+              </div>
+              <div class="field">
+                <label for="k-pesan">Pesan</label>
+                <textarea id="k-pesan" name="pesan" rows="4" placeholder="Ceritakan acara, tanggal, dan perkiraan jumlah porsi..."></textarea>
+                <span class="galat"></span>
+              </div>
+              <button type="submit" class="tombol tombol-lebar tombol-wa">
+                <svg class="ikon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                Kirim via WhatsApp
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <div class="layar-dalam footer-grid">
+        <div class="footer-merek">
+          <img src="logo white.png" alt="Chef Catering" width="350" height="349" />
+          <p>Nasi kotak &amp; catering rumahan dengan bahan segar setiap hari. Dari dapur kami, untuk momen berharga Anda.</p>
+        </div>
+        <div>
+          <h5 class="footer-judul">Menu</h5>
+          <ul class="footer-daftar" id="footer-menu"></ul>
+        </div>
+        <div>
+          <h5 class="footer-judul">Navigasi</h5>
+          <ul class="footer-daftar">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#aboutus">About Us</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="footer-judul">Kontak</h5>
+          <ul class="footer-daftar footer-kontak" id="footer-kontak"></ul>
+        </div>
+      </div>
+      <div class="layar-dalam footer-bawah">
+        <span>&copy; <span id="tahun"></span> Chef Catering. Semua hak dilindungi.</span>
+        <span>Nasi Kotak &amp; Catering Rumahan</span>
+      </div>
+    </footer>
+
+    <!-- ===== KERANJANG PESANAN ===== -->
+    <div class="tirai" id="tirai"></div>
+    <aside class="laci" id="laci" aria-hidden="true" aria-label="Keranjang pesanan">
+      <div class="laci-kepala">
+        <h3>Keranjang Pesanan</h3>
+        <button type="button" class="tombol-ikon" id="tutup-laci" aria-label="Tutup keranjang">
+          <svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="laci-isi">
+        <div class="laci-kosong" id="laci-kosong">
+          <span class="laci-kosong-ikon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          </span>
+          <strong>Keranjang masih kosong</strong>
+          <p>Yuk pilih nasi kotak favoritmu dulu.</p>
+          <button type="button" class="tombol" id="laci-lihat-menu">Lihat Menu</button>
+        </div>
+        <div id="laci-konten" hidden>
+          <div class="laci-daftar" id="laci-daftar"></div>
+          <h4 class="laci-subjudul">Data Pengantaran</h4>
+          <form id="form-pesan" novalidate>
+            <div class="field">
+              <label for="p-nama">Nama pemesan</label>
+              <input id="p-nama" type="text" placeholder="Nama lengkap" autocomplete="name" />
+              <span class="galat"></span>
+            </div>
+            <div class="field">
+              <label for="p-wa">No. WhatsApp</label>
+              <input id="p-wa" type="tel" placeholder="08xx xxxx xxxx" autocomplete="tel" />
+              <span class="galat"></span>
+            </div>
+            <div class="field">
+              <label for="p-tanggal">Tanggal antar</label>
+              <input id="p-tanggal" type="date" />
+              <span class="galat"></span>
+            </div>
+            <div class="field">
+              <label for="p-alamat">Alamat pengantaran</label>
+              <textarea id="p-alamat" rows="2" placeholder="Nama gedung / jalan, nomor, patokan"></textarea>
+              <span class="galat"></span>
+            </div>
+            <div class="field">
+              <label for="p-catatan">Catatan <small>(opsional)</small></label>
+              <input id="p-catatan" type="text" placeholder="Contoh: tanpa sambal, antar jam 11" />
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="laci-kaki" id="laci-kaki" hidden>
+        <div class="laci-total">
+          <span>Total</span>
+          <strong id="laci-total">Rp 0</strong>
+        </div>
+        <button type="button" class="tombol tombol-lebar tombol-wa" id="tombol-pesan">
+          <svg class="ikon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+          Pesan via WhatsApp
+        </button>
+      </div>
+    </aside>
+
+    <!-- ===== LIGHTBOX FOTO ===== -->
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Foto menu">
+      <button type="button" class="lb-tutup" id="lb-tutup" aria-label="Tutup foto">
+        <svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <button type="button" class="lb-panah lb-kiri" id="lb-sebelum" aria-label="Foto sebelumnya">
+        <svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <figure class="lb-gambar">
+        <img id="lb-gambar" alt="" />
+        <figcaption id="lb-ket"></figcaption>
+      </figure>
+      <button type="button" class="lb-panah lb-kanan" id="lb-sesudah" aria-label="Foto berikutnya">
+        <svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <button type="button" class="fab fab-atas" id="tombol-atas" aria-label="Kembali ke atas">
+      <svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    </button>
+    <button type="button" class="fab fab-keranjang" id="fab-keranjang" aria-label="Buka keranjang pesanan">
+      <svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+      <span class="lencana" id="lencana-fab" hidden>0</span>
+    </button>
+
+    <script src="data.js"></script>
+    <script src="javascript.js"></script>
+  </body>
+</html>
